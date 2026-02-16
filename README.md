@@ -3,7 +3,7 @@
 **Demo project for Container Days London 2026**  
 Talk: *"defer: The Silent Hero of Kubernetes Operators"*
 
-A Kubernetes operator that manages hudroculture gardens by monitoring and adjusting temperature. This project demonstrates best practices for using Go's `defer` statement to manage status conditions in Kubernetes operators.
+A Kubernetes operator that manages hydroculture gardens by monitoring and adjusting temperature. This project demonstrates best practices for using Go's `defer` statement to manage status conditions in Kubernetes operators.
 
 ## What This Demonstrates
 
